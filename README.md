@@ -42,3 +42,10 @@ This project demonstrates an end-to-end machine learning workflow for a real-wor
 - Apply cross-validation and hyperparameter tuning
 - Deploy the model as a web application using Flask
 
+## Author
+Vaka Sai Pavan  
+AI/ML Engineer (Fresher)  
+GitHub: https://github.com/saipavanvaka  
+LinkedIn: https://linkedin.com/in/saipavanvaka
+
+
